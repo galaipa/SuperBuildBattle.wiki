@@ -13,4 +13,13 @@ The setup of the game is very fast and easy using an **ingame GUI**. Type /bbadm
 5. Arenas: Where do they have to build? You will have to set one for each player.
 
 
-Finished! You can start enjoying the game :D
+Finished! You can start enjoying the game :D 
+
+With the ingame GUI setup you can already start playing, but if you want more customization continue reading.
+
+![Signs](https://proxy.spigotmc.org/71073d17bde3acc8876e2bb398f6a43d2306f538?url=https%3A%2F%2Fi.imgur.com%2Fq0cN9wJ.png)
+
+You can create interactive signs easily. You just have to writte [BuildBattle] in the first line and Join in the third. 
+
+>! ![Sign](https://www.spigotmc.org/attachments/cartel-png.47241/)
+
