@@ -11,3 +11,5 @@ Here is a list explaining the future features we will add in other releases.
   * Add Pre-Lobby
   * Add Weather Change
   * Add Titles & Subtitles
+
+> Please dont distribute this plugin with your name.
