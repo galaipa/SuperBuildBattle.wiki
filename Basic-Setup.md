@@ -1,0 +1,16 @@
+![Setup](https://proxy.spigotmc.org/2012c95fa79305fa893f21d9d453e2f1a2266692?url=https%3A%2F%2Fi.imgur.com%2FSKAXF8I.png)
+
+The setup of the game is very fast and easy using an **ingame GUI**. Type /bbadmin to open it. You will have to set this parametres just right clicking, with out opening the inventory.
+
+1. Time: How much time will the players have to build? 
+
+2. Min Players : With how many players will the game auto-start?
+
+3. Max Players: How many players can play at the same time?
+
+4. Lobby: Where will the players be teleported after the game?
+
+5. Arenas: Where do they have to build? You will have to set one for each player.
+
+
+Finished! You can start enjoying the game :D
