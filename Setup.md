@@ -17,9 +17,25 @@ Finished! You can start enjoying the game :D
 
 With the ingame GUI setup you can already start playing, but if you want more customization continue reading.
 
+## Languages:
+
+The plugin has languages support. The plugin is already translated to basque**(eu)**, english**(en)**, spanish **(es)** and portuguese **(pl)** . You can select it in the config.
+
+If you translate the plugin to an other language send it to me, so I can add it to next release!
+
+## Rewards:
+
+You can set the rewards of the game in the config:
+
+**Command:** You can set a command that will be runned at the end of the game for each player
+
+**Vault:** You can give the players money rewards. You need to have Vault and an economy plugin installed
+
+**PlayerPoints:** Give the players points using the PlayerPoints plugin
+
 ![Signs](https://proxy.spigotmc.org/71073d17bde3acc8876e2bb398f6a43d2306f538?url=https%3A%2F%2Fi.imgur.com%2Fq0cN9wJ.png)
 
 You can create interactive signs easily. You just have to writte [BuildBattle] in the first line and Join in the third. 
 
->! ![Sign](https://www.spigotmc.org/attachments/cartel-png.47241/)
+![Sign](https://www.spigotmc.org/attachments/cartel-png.47241/)
 
