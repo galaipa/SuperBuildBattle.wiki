@@ -10,7 +10,11 @@
 
 **/buildbattleadmin :** Open the admin GUI
 
-**/buildbattleadmin topic [Topic] :** Add a new topic to the topics list
+**/buildbattleadmin topic [Topic] :** Add a new topic
+
+**/buildbattleadmin removetopic [Topic] :** Remove a topic 
+
+**/buildbattleadmin topiclist :** See all the topics
 
 **/buildbattleadmin start :** Force the start of the game
 
