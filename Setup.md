@@ -19,13 +19,13 @@ Finished! You can start enjoying the game :D
 
 With the ingame GUI setup you can already start playing, but if you want more customization continue reading.
 
-## Languages:
+![](http://i.imgur.com/ravaPNm.png?1)
 
 The plugin has languages support. The plugin is already translated to basque**(eu)**, english**(en)**, spanish **(es)** and portuguese **(pl)** . You can select it in the config.
 
 If you translate the plugin to an other language send it to me, so I can add it to next release!
 
-## Rewards:
+![](http://i.imgur.com/08KLo7s.png?1)
 
 You can set the rewards of the game in the config:
 
