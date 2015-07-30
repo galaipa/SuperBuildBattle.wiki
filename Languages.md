@@ -6,7 +6,7 @@ The plugin is avaliable in multiple languages:
 
 - Spanish [es]
 
-- French [fr] (By TheIntelloBox)
+- French [fr]  (By TheIntelloBox)
 
 - Portuguese [pl]
 
