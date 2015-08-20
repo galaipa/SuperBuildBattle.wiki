@@ -17,23 +17,4 @@ The setup of the game is very fast and easy using an **ingame GUI**. Type /bbadm
 
 Finished! You can start enjoying the game :D 
 
-With the ingame GUI setup you can already start playing, but if you want more customization continue reading.
-
-
-
-![](http://i.imgur.com/08KLo7s.png?1)
-
-You can set the rewards of the game in the config:
-
-**Command:** You can set a command that will be runned at the end of the game for each player
-
-**Vault:** You can give the players money rewards. You need to have Vault and an economy plugin installed
-
-**PlayerPoints:** Give the players points using the PlayerPoints plugin
-
-![Signs](https://proxy.spigotmc.org/71073d17bde3acc8876e2bb398f6a43d2306f538?url=https%3A%2F%2Fi.imgur.com%2Fq0cN9wJ.png)
-
-You can create interactive signs easily. You just have to writte [BuildBattle] in the first line and Join in the third. 
-
-![Sign](https://www.spigotmc.org/attachments/cartel-png.47241/)
-
+With the ingame GUI setup you can already start playing but if you want more customisation read the [extra configuration](https://github.com/galaipa/SuperBuildBattle/wiki/Extra-configuration) page.
