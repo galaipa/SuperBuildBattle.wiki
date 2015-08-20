@@ -18,6 +18,7 @@ The plugin is avaliable in multiple languages that can be selected in the config
 
 
 If you translate the plugin to an other language send it to me, so I can add it to next release!
+
 ![](http://i.imgur.com/08KLo7s.png?1)
 
 You can set the rewards of the game in the config:
