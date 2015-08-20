@@ -6,6 +6,8 @@ Based on the famous HyPixel minigame. The plugin is in BETAand it might have mul
 
 [Setup](https://github.com/galaipa/SuperBuildBattle/wiki/Setup)
 
+[Extra configuration](https://github.com/galaipa/SuperBuildBattle/wiki/Extra-configuration)
+
 [Commands and Permissions](https://github.com/galaipa/SuperBuildBattle/wiki/Commands-and-Permissions)
 
 [Reporting a bug](https://github.com/galaipa/SuperBuildBattle/wiki/Reporting-a-BUG)
