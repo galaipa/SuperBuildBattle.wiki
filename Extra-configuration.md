@@ -31,7 +31,7 @@ You can set the rewards of the game in the config:
 
 ![Signs](https://proxy.spigotmc.org/71073d17bde3acc8876e2bb398f6a43d2306f538?url=https%3A%2F%2Fi.imgur.com%2Fq0cN9wJ.png)
 
-You can create interactive signs easily. You just have to writte [BuildBattle] in the first line and Join in the third. 
+You can create interactive signs easily. You just have to writte [BuildBattle] in the first line and Join in the third. You can also create leave signs writting leave instead of join.
 
 ![Sign](https://www.spigotmc.org/attachments/cartel-png.47241/)
 ### **Commad Whitelist**
