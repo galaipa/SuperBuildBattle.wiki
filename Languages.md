@@ -12,9 +12,9 @@ The plugin is avaliable in multiple languages:
 
 - Portuguese [pl]
 
-- Czech [cz] (By ypxo)
+- Czech [cz] -By ypxo-
 
-- Catalan (By maariiio3)
+- Catalan -By maariiio3-
 
 
 If you translate the plugin to an other language send it to me, so I can add it to next release!
