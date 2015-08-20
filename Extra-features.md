@@ -1,3 +1,18 @@
+![](http://i.imgur.com/08KLo7s.png?1)
+
+You can set the rewards of the game in the config:
+
+**Command:** You can set a command that will be runned at the end of the game for each player. The variable for the player name is $player$
+
+**Vault:** You can give the players money rewards. You need to have Vault and an economy plugin installed
+
+**PlayerPoints:** Give the players points using the PlayerPoints plugin
+
+![Signs](https://proxy.spigotmc.org/71073d17bde3acc8876e2bb398f6a43d2306f538?url=https%3A%2F%2Fi.imgur.com%2Fq0cN9wJ.png)
+
+You can create interactive signs easily. You just have to writte [BuildBattle] in the first line and Join in the third. 
+
+![Sign](https://www.spigotmc.org/attachments/cartel-png.47241/)
 ### **Commad Whitelist**
 All commands are blocked during the game, but there is a whitelist, where you can add the commands you don't want to be blocked. You can add them manually in the config, or using this commands:
 * /bbadmin cmdwhitelist add [Command with out the /]
