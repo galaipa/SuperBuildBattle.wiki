@@ -31,6 +31,6 @@
 
 The plugin has only two main permission nodes:
 
-**bb.user** : Use all user commands (/bb)
+**bb.user** : For user commands (/bb)
 
-**bb.admin** : Use all user commands (/bbadmin)
+**bb.admin** : For admin commands (/bbadmin)
