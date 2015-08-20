@@ -11,4 +11,4 @@ You can block certain items to be used during the game. For that you just have t
 * /bbadmin itemblacklist list 
 
 ### Start Command
-You can run a command to each player joins the game. The prefix for the player name is $player$
+You can run a command to each player who joins the game. The prefix for the player name is $player$
