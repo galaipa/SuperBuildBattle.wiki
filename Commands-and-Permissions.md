@@ -20,6 +20,11 @@
 
 **/buildbattleadmin stop :** Force the end of the game
 
+**/buildbattleadmin whitelistcmd add / remove / list :** Add or remove commands to the whitelist
+
+**/buildbattleadmin itemblacklist add / remove / list :** Add or remove items to the blacklist
+
+
 /buildbattle = /bb - /buildbattleadmin = /bbadmin
 
 ![Permissions](https://proxy.spigotmc.org/799927a108f283963b06ddd1794ca8ba682b148f?url=https%3A%2F%2Fi.imgur.com%2FvTejwE0.png)
